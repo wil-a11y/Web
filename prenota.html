@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prenota | 8-bit to Infinite</title>
+  <link rel="shortcut icon" href="immagini/logo.png" type="image/png">
+  <meta name="description" content="Prenota la tua visita alla mostra 8-bit to Infinite.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-dark py-2">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase small" href="index.html">
+        <img class="site-logo" src="immagini/logo.png" alt="8-bit to Infinite">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bootstrapNav" aria-controls="bootstrapNav" aria-expanded="false" aria-label="Apri menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="bootstrapNav">
+        <ul class="navbar-nav ms-auto gap-lg-2 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="percorso.html">Percorso</a></li>
+          <li class="nav-item"><a class="nav-link" href="eventi.html">Eventi</a></li>
+          <li class="nav-item"><a class="nav-link" href="info.html">Info visita</a></li>
+          <li class="nav-item ms-lg-2">
+            <a href="#" class="btn btn-outline-light btn-pixel btn-pixel--header btn-sm ms-lg-2">Prenota</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="booking-page section-pad-lg">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <span class="section-label">Prenotazione</span>
+            <h1 class="hero-title page-hero-title">
+              <span class="font-display">Pr</span><span class="font-artific">e</span><span class="font-display">nota la</span><br>
+              <span class="font-display">tua vis</span><span class="font-artific">i</span><span class="font-display">ta</span>
+            </h1>
+            <hr class="pixel-divider">
+            <p class="section-text">
+              Scegli giorno, orario e numero di persone. Ti ricontatteremo per confermare disponibilita e dettagli finali.
+            </p>
+            <div class="booking-summary">
+              <div>
+                <span><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Date</span>
+                <strong>24 ott 2026 - 28 feb 2027</strong>
+              </div>
+              <div>
+                <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Sede</span>
+                <strong>Viale Vittorio Veneto 2</strong>
+              </div>
+              <div>
+                <span><i class="fa-solid fa-ticket" aria-hidden="true"></i> Biglietti</span>
+                <strong>Intero 15 euro, ridotto 12 euro</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="booking-form" action="#" method="post">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="visit-date">Data visita</label>
+                  <input type="date" id="visit-date" name="visit-date" min="2026-10-24" max="2027-02-28" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="visit-time">Orario</label>
+                  <select id="visit-time" name="visit-time" required>
+                    <option value="">Seleziona</option>
+                    <option>10:00</option>
+                    <option>12:00</option>
+                    <option>15:00</option>
+                    <option>17:00</option>
+                    <option>19:00</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="people">Persone</label>
+                  <input type="number" id="people" name="people" min="1" max="30" value="1" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="visit-type">Tipo visita</label>
+                  <select id="visit-type" name="visit-type" required>
+                    <option>Visita libera</option>
+                    <option>Visita guidata</option>
+                    <option>Gruppo</option>
+                    <option>Scuola</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="accessibility">Accessibilita</label>
+                  <select id="accessibility" name="accessibility">
+                    <option>Nessuna richiesta</option>
+                    <option>Ascensore / percorso accessibile</option>
+                    <option>Quiet time</option>
+                    <option>Supporto sottotitoli</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="name">Nome e cognome</label>
+                  <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="col-12">
+                  <label for="notes">Note</label>
+                  <textarea id="notes" name="notes" rows="3" placeholder="Richieste particolari o informazioni utili..."></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="booking-check">
+                    <input type="checkbox" name="privacy" required>
+                    <span>Accetto il trattamento dei dati per essere ricontattato sulla prenotazione.</span>
+                  </label>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-pixel">Invia richiesta</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contatti">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <div class="footer-brand">
+            <img src="immagini/logo.png" alt="8-bit to Infinite">
+          </div>
+          <p class="footer-desc">
+            Una mostra immersiva dedicata all'evoluzione dei videogiochi: dai primi pixel 8-bit al gaming contemporaneo.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-2">
+          <p class="footer-title">Esplora</p>
+          <ul class="footer-links">
+            <li><a href="index.html#top">Home</a></li>
+            <li><a href="index.html#percorso">Percorso</a></li>
+            <li><a href="index.html#esperienza">Esperienza</a></li>
+            <li><a href="index.html#eventi">Eventi</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-title">Info</p>
+          <ul class="footer-links">
+            <li><a href="index.html#info">Info visita</a></li>
+            <li><a href="prenota.html">Biglietti</a></li>
+            <li><a href="index.html#info">Accessibilita</a></li>
+            <li><a href="index.html#info">Gruppi e scuole</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <p class="footer-title">Contatti</p>
+          <ul class="footer-links">
+            <li><a href="index.html#info">Informazioni</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 8-bit to Infinite</p>
+        <p class="footer-credit">Sito web realizzato da Marco Romanó 3B</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
